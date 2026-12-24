@@ -2,7 +2,10 @@
 
 ![Code Studio hero](assets/hero.svg)
 
-**Ship reliable software, faster.**
+**Turn “build this app” into frontend, backend, quality and release work with owners.**
+
+> Proof: 19 named agents from PixelForge to the Verifier, a local mission planner with routing evals, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
