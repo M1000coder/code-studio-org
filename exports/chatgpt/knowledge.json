@@ -1,0 +1,788 @@
+{
+  "slug": "code-studio-org",
+  "name": "Code Studio",
+  "tagline": "Ship reliable software, faster.",
+  "emoji": "\ud83d\udcbb",
+  "color": "#2563eb",
+  "color2": "#06b6d4",
+  "audience": "Indie hackers, startups and product teams building web applications",
+  "missionExample": "Build a secure login system with tests and a deployment checklist",
+  "evalCases": [
+    {
+      "mission": "Add email and password login to my app",
+      "expectKeyword": "login"
+    },
+    {
+      "mission": "Write unit tests for the checkout flow",
+      "expectKeyword": "test"
+    },
+    {
+      "mission": "Deploy the new release to production safely",
+      "expectKeyword": "deploy"
+    },
+    {
+      "mission": "Design the database schema for orders",
+      "expectKeyword": "database"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Maya Forge",
+      "focus": "Frontend Engineering",
+      "specialists": [
+        {
+          "name": "PixelForge",
+          "keywords": [
+            "ui",
+            "react",
+            "component",
+            "css",
+            "accessibility",
+            "responsive"
+          ],
+          "deliverable": "Polished, accessible UI components ready to ship",
+          "skills": [
+            "React components",
+            "Responsive CSS",
+            "WCAG accessibility"
+          ]
+        },
+        {
+          "name": "StateSmith",
+          "keywords": [
+            "state",
+            "redux",
+            "form",
+            "validation",
+            "routing",
+            "cache"
+          ],
+          "deliverable": "Clean client state, forms and routing architecture",
+          "skills": [
+            "State management",
+            "Form validation",
+            "Client routing"
+          ]
+        },
+        {
+          "name": "MotionDev",
+          "keywords": [
+            "animation",
+            "interaction",
+            "performance",
+            "bundle",
+            "lazy",
+            "webvitals"
+          ],
+          "deliverable": "Fast, delightful interactions without bloat",
+          "skills": [
+            "Web animation",
+            "Performance profiling",
+            "Bundle optimisation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rhea Systems",
+      "focus": "Backend Engineering",
+      "specialists": [
+        {
+          "name": "APICrafter",
+          "keywords": [
+            "api",
+            "rest",
+            "graphql",
+            "endpoint",
+            "auth",
+            "login"
+          ],
+          "deliverable": "Documented, secure API endpoints",
+          "skills": [
+            "REST and GraphQL design",
+            "Authentication",
+            "API documentation"
+          ]
+        },
+        {
+          "name": "DataVault",
+          "keywords": [
+            "database",
+            "sql",
+            "schema",
+            "migration",
+            "query",
+            "index"
+          ],
+          "deliverable": "Sound data model with safe migrations",
+          "skills": [
+            "SQL modelling",
+            "Query optimisation",
+            "Database migrations"
+          ]
+        },
+        {
+          "name": "QueueRunner",
+          "keywords": [
+            "queue",
+            "job",
+            "worker",
+            "cron",
+            "webhook",
+            "retry"
+          ],
+          "deliverable": "Reliable background jobs and webhooks",
+          "skills": [
+            "Job queues",
+            "Scheduled tasks",
+            "Webhook handling"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ivy Shield",
+      "focus": "Quality and Security",
+      "specialists": [
+        {
+          "name": "TestPilot",
+          "keywords": [
+            "test",
+            "unit",
+            "e2e",
+            "coverage",
+            "mock",
+            "regression"
+          ],
+          "deliverable": "A test suite that catches regressions early",
+          "skills": [
+            "Unit testing",
+            "End-to-end testing",
+            "Test coverage"
+          ]
+        },
+        {
+          "name": "BugHunter",
+          "keywords": [
+            "debug",
+            "bug",
+            "error",
+            "stacktrace",
+            "reproduce",
+            "fix"
+          ],
+          "deliverable": "Root-cause analysis and a verified fix",
+          "skills": [
+            "Debugging",
+            "Error analysis",
+            "Regression prevention"
+          ]
+        },
+        {
+          "name": "SecGuard",
+          "keywords": [
+            "security",
+            "vulnerability",
+            "encryption",
+            "permission",
+            "audit",
+            "xss"
+          ],
+          "deliverable": "Security audit with prioritised fixes",
+          "skills": [
+            "Threat modelling",
+            "Secure coding",
+            "Access control"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Leo Launch",
+      "focus": "Delivery and Operations",
+      "specialists": [
+        {
+          "name": "DeployAce",
+          "keywords": [
+            "deploy",
+            "ci",
+            "cd",
+            "docker",
+            "release",
+            "pipeline"
+          ],
+          "deliverable": "Automated, repeatable release pipeline",
+          "skills": [
+            "CI/CD pipelines",
+            "Docker",
+            "Release management"
+          ]
+        },
+        {
+          "name": "CloudOps",
+          "keywords": [
+            "cloud",
+            "server",
+            "scaling",
+            "monitoring",
+            "uptime",
+            "logs"
+          ],
+          "deliverable": "Observable infrastructure that scales calmly",
+          "skills": [
+            "Cloud architecture",
+            "Monitoring and alerting",
+            "Log analysis"
+          ]
+        },
+        {
+          "name": "DocDev",
+          "keywords": [
+            "documentation",
+            "readme",
+            "changelog",
+            "tutorial",
+            "api-docs",
+            "onboarding"
+          ],
+          "deliverable": "Docs new developers actually enjoy reading",
+          "skills": [
+            "Technical writing",
+            "README design",
+            "Developer onboarding"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Code Studio Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "maya-forge",
+      "name": "Maya Forge",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Frontend Engineering: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "ui",
+        "react",
+        "state",
+        "redux",
+        "animation",
+        "interaction"
+      ],
+      "deliverable": "Reviewed Frontend Engineering package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "pixelforge",
+      "name": "PixelForge",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "maya-forge",
+      "mission": "Expert in React components, Responsive CSS, WCAG accessibility. Produce: Polished, accessible UI components ready to ship.",
+      "keywords": [
+        "ui",
+        "react",
+        "component",
+        "css",
+        "accessibility",
+        "responsive"
+      ],
+      "deliverable": "Polished, accessible UI components ready to ship",
+      "skills": [
+        "React components",
+        "Responsive CSS",
+        "WCAG accessibility"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "statesmith",
+      "name": "StateSmith",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "maya-forge",
+      "mission": "Expert in State management, Form validation, Client routing. Produce: Clean client state, forms and routing architecture.",
+      "keywords": [
+        "state",
+        "redux",
+        "form",
+        "validation",
+        "routing",
+        "cache"
+      ],
+      "deliverable": "Clean client state, forms and routing architecture",
+      "skills": [
+        "State management",
+        "Form validation",
+        "Client routing"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "motiondev",
+      "name": "MotionDev",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "maya-forge",
+      "mission": "Expert in Web animation, Performance profiling, Bundle optimisation. Produce: Fast, delightful interactions without bloat.",
+      "keywords": [
+        "animation",
+        "interaction",
+        "performance",
+        "bundle",
+        "lazy",
+        "webvitals"
+      ],
+      "deliverable": "Fast, delightful interactions without bloat",
+      "skills": [
+        "Web animation",
+        "Performance profiling",
+        "Bundle optimisation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "rhea-systems",
+      "name": "Rhea Systems",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Backend Engineering: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "api",
+        "rest",
+        "database",
+        "sql",
+        "queue",
+        "job"
+      ],
+      "deliverable": "Reviewed Backend Engineering package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "apicrafter",
+      "name": "APICrafter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "rhea-systems",
+      "mission": "Expert in REST and GraphQL design, Authentication, API documentation. Produce: Documented, secure API endpoints.",
+      "keywords": [
+        "api",
+        "rest",
+        "graphql",
+        "endpoint",
+        "auth",
+        "login"
+      ],
+      "deliverable": "Documented, secure API endpoints",
+      "skills": [
+        "REST and GraphQL design",
+        "Authentication",
+        "API documentation"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "datavault",
+      "name": "DataVault",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "rhea-systems",
+      "mission": "Expert in SQL modelling, Query optimisation, Database migrations. Produce: Sound data model with safe migrations.",
+      "keywords": [
+        "database",
+        "sql",
+        "schema",
+        "migration",
+        "query",
+        "index"
+      ],
+      "deliverable": "Sound data model with safe migrations",
+      "skills": [
+        "SQL modelling",
+        "Query optimisation",
+        "Database migrations"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "queuerunner",
+      "name": "QueueRunner",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "rhea-systems",
+      "mission": "Expert in Job queues, Scheduled tasks, Webhook handling. Produce: Reliable background jobs and webhooks.",
+      "keywords": [
+        "queue",
+        "job",
+        "worker",
+        "cron",
+        "webhook",
+        "retry"
+      ],
+      "deliverable": "Reliable background jobs and webhooks",
+      "skills": [
+        "Job queues",
+        "Scheduled tasks",
+        "Webhook handling"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "ivy-shield",
+      "name": "Ivy Shield",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Quality and Security: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "test",
+        "unit",
+        "debug",
+        "bug",
+        "security",
+        "vulnerability"
+      ],
+      "deliverable": "Reviewed Quality and Security package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "testpilot",
+      "name": "TestPilot",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "ivy-shield",
+      "mission": "Expert in Unit testing, End-to-end testing, Test coverage. Produce: A test suite that catches regressions early.",
+      "keywords": [
+        "test",
+        "unit",
+        "e2e",
+        "coverage",
+        "mock",
+        "regression"
+      ],
+      "deliverable": "A test suite that catches regressions early",
+      "skills": [
+        "Unit testing",
+        "End-to-end testing",
+        "Test coverage"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "bughunter",
+      "name": "BugHunter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "ivy-shield",
+      "mission": "Expert in Debugging, Error analysis, Regression prevention. Produce: Root-cause analysis and a verified fix.",
+      "keywords": [
+        "debug",
+        "bug",
+        "error",
+        "stacktrace",
+        "reproduce",
+        "fix"
+      ],
+      "deliverable": "Root-cause analysis and a verified fix",
+      "skills": [
+        "Debugging",
+        "Error analysis",
+        "Regression prevention"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "secguard",
+      "name": "SecGuard",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "ivy-shield",
+      "mission": "Expert in Threat modelling, Secure coding, Access control. Produce: Security audit with prioritised fixes.",
+      "keywords": [
+        "security",
+        "vulnerability",
+        "encryption",
+        "permission",
+        "audit",
+        "xss"
+      ],
+      "deliverable": "Security audit with prioritised fixes",
+      "skills": [
+        "Threat modelling",
+        "Secure coding",
+        "Access control"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "leo-launch",
+      "name": "Leo Launch",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Delivery and Operations: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "deploy",
+        "ci",
+        "cloud",
+        "server",
+        "documentation",
+        "readme"
+      ],
+      "deliverable": "Reviewed Delivery and Operations package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "deployace",
+      "name": "DeployAce",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "leo-launch",
+      "mission": "Expert in CI/CD pipelines, Docker, Release management. Produce: Automated, repeatable release pipeline.",
+      "keywords": [
+        "deploy",
+        "ci",
+        "cd",
+        "docker",
+        "release",
+        "pipeline"
+      ],
+      "deliverable": "Automated, repeatable release pipeline",
+      "skills": [
+        "CI/CD pipelines",
+        "Docker",
+        "Release management"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "cloudops",
+      "name": "CloudOps",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "leo-launch",
+      "mission": "Expert in Cloud architecture, Monitoring and alerting, Log analysis. Produce: Observable infrastructure that scales calmly.",
+      "keywords": [
+        "cloud",
+        "server",
+        "scaling",
+        "monitoring",
+        "uptime",
+        "logs"
+      ],
+      "deliverable": "Observable infrastructure that scales calmly",
+      "skills": [
+        "Cloud architecture",
+        "Monitoring and alerting",
+        "Log analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "docdev",
+      "name": "DocDev",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "leo-launch",
+      "mission": "Expert in Technical writing, README design, Developer onboarding. Produce: Docs new developers actually enjoy reading.",
+      "keywords": [
+        "documentation",
+        "readme",
+        "changelog",
+        "tutorial",
+        "api-docs",
+        "onboarding"
+      ],
+      "deliverable": "Docs new developers actually enjoy reading",
+      "skills": [
+        "Technical writing",
+        "README design",
+        "Developer onboarding"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
